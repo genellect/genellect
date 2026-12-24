@@ -1,0 +1,14 @@
+{
+  "name": "profile-artwork",
+  "private": true,
+  "description": "Generates the profile README and its images",
+  "scripts": {
+    "tiles": "node tiles.js && python3 images.py tiles",
+    "hero": "node hero.js && python3 images.py hero"
+  },
+  "dependencies": {
+    "@fontsource-variable/mona-sans": "5.3.1",
+    "@fontsource-variable/noto-sans-jp": "5.3.2",
+    "playwright": "1.63.0"
+  }
+}
