@@ -47,3 +47,13 @@ StarDist artwork: linked as the logo by the [official StarDist README](https://g
 
 Next.js artwork: [official Vercel brand assets](https://vercel.com/geist/brands), embedded as vector paths instead of the previous 48 x 48 PNG.
 Vercel, the Vercel design, Next.js and related marks, designs and logos are trademarks or registered trademarks of Vercel, Inc. or its affiliates in the US and other countries.
+
+## Marks from icon sets
+
+These marks come from published icon sets rather than the project's own site. The CodeQL entry uses the GitHub mark.
+
+| Tile | Icon set |
+| --- | --- |
+| `nvidia.svg` (CUDA), `cloudflareworkers.svg` (Durable Objects), `neon.svg` | Simple Icons 16.41.0 (CC0-1.0) |
+| `cloud-run.svg`, `cloud-tasks.svg`, `cloud-iam.svg`, `secret-manager.svg`, `artifact-registry.svg`, `cloud-monitoring.svg` | Google Cloud Icons, `@iconify-json/gcp` 1.2.4 (Apache-2.0) |
+| `opentelemetry.svg` | SVG Logos, `@iconify-json/logos` 1.2.21 (CC0-1.0) |

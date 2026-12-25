@@ -23,13 +23,13 @@ A new technology also needs its logo in `assets/stack/`, in the same format as t
 
 ## Change the animated name
 
-Edit `relief.js` (lettering, light, colours), then check a few frames in `.frames/`:
+Edit `relief.js` for the lettering and light, then check a few frames in `.frames/`:
 
 ```bash
 node hero.js 24,48,84
 ```
 
-Render and encode the full animation, which takes about 10 minutes:
+Render the white animation once, then colour and encode it for both GitHub themes. The colours are in `images.py`. This takes about 7 minutes:
 
 ```bash
 npm run hero
