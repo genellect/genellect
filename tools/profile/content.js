@@ -7,12 +7,11 @@ const COPY={
 };
 
 const ROWS=[
-  ['AI Engineering',[['OpenAI API','openai','https://openai.com/api/'],['Anthropic API','anthropic','https://www.anthropic.com/'],['PyTorch','pytorch','https://pytorch.org/'],['CUDA','nvidia','https://developer.nvidia.com/cuda-zone']]],
-  ['Cloud Architecture',[['Google Cloud','google-cloud','https://cloud.google.com/'],['AWS','aws','https://aws.amazon.com/'],['Cloudflare','cloudflare','https://www.cloudflare.com/'],['Terraform','terraform','https://developer.hashicorp.com/terraform']]],
-  ['Serverless & Edge',[['Cloud Run','cloud-run','https://cloud.google.com/run'],['Durable Objects','cloudflareworkers','https://developers.cloudflare.com/durable-objects/'],['Cloud Tasks','cloud-tasks','https://cloud.google.com/tasks'],['Modal','modal','https://modal.com/']]],
-  ['Data Infrastructure',[['PostgreSQL','postgresql','https://www.postgresql.org/'],['Supabase','supabase','https://supabase.com/'],['Neon','neon','https://neon.com/'],['R2','cloudflare','https://developers.cloudflare.com/r2/']]],
-  ['Security & Identity',[['Cloud IAM','cloud-iam','https://cloud.google.com/iam'],['Secret Manager','secret-manager','https://cloud.google.com/security/products/secret-manager'],['CodeQL','github-actions','https://codeql.github.com/'],['Cloudflare Access','cloudflare','https://www.cloudflare.com/zero-trust/products/access/']]],
-  ['Platform & Reliability',[['GitHub Actions','github-actions','https://github.com/features/actions'],['Artifact Registry','artifact-registry','https://cloud.google.com/artifact-registry/docs'],['OpenTelemetry','opentelemetry','https://opentelemetry.io/'],['Cloud Monitoring','cloud-monitoring','https://cloud.google.com/monitoring']]]
+  ['AI Engineering',[['OpenAI API','openai','https://openai.com/api/'],['Anthropic API','anthropic','https://www.anthropic.com/'],['PyTorch','pytorch','https://pytorch.org/'],['Modal','modal','https://modal.com/']]],
+  ['Cloud Platforms',[['AWS','aws','https://aws.amazon.com/'],['Google Cloud','google-cloud','https://cloud.google.com/'],['Cloudflare','cloudflare','https://www.cloudflare.com/'],['Vercel','vercel','https://vercel.com/']]],
+  ['Infrastructure',[['Docker','docker','https://www.docker.com/'],['Kubernetes','kubernetes','https://kubernetes.io/'],['Terraform','terraform','https://developer.hashicorp.com/terraform'],['NGINX','nginx','https://nginx.org/']]],
+  ['Serverless & Edge',[['AWS Lambda','aws-lambda','https://aws.amazon.com/lambda/'],['Cloud Run','cloud-run','https://cloud.google.com/run'],['Cloudflare Workers','cloudflareworkers','https://workers.cloudflare.com/'],['CloudFront','cloudfront','https://aws.amazon.com/cloudfront/']]],
+  ['Data & Storage',[['PostgreSQL','postgresql','https://www.postgresql.org/'],['Redis','redis','https://redis.io/'],['Supabase','supabase','https://supabase.com/'],['Amazon S3','amazon-s3','https://aws.amazon.com/s3/']]]
 ];
 
 module.exports={COPY,ROWS};

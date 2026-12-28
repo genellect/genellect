@@ -54,6 +54,6 @@ These marks come from published icon sets rather than the project's own site. Th
 
 | Tile | Icon set |
 | --- | --- |
-| `nvidia.svg` (CUDA), `cloudflareworkers.svg` (Durable Objects), `neon.svg` | Simple Icons 16.41.0 (CC0-1.0) |
+| `nvidia.svg` (CUDA), `cloudflareworkers.svg` (Cloudflare Workers), `neon.svg` | Simple Icons 16.41.0 (CC0-1.0) |
 | `cloud-run.svg`, `cloud-tasks.svg`, `cloud-iam.svg`, `secret-manager.svg`, `artifact-registry.svg`, `cloud-monitoring.svg` | Google Cloud Icons, `@iconify-json/gcp` 1.2.4 (Apache-2.0) |
-| `opentelemetry.svg` | SVG Logos, `@iconify-json/logos` 1.2.21 (CC0-1.0) |
+| `opentelemetry.svg`, `vercel.svg`, `kubernetes.svg`, `redis.svg`, `aws-lambda.svg`, `cloudfront.svg`, `amazon-s3.svg` | SVG Logos, `@iconify-json/logos` 1.2.21 (CC0-1.0) |
